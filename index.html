@@ -5,9 +5,42 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mona Ascha, MD</title>
     <meta name="description" content="Surgeon, Data Scientist, and Medical Consultant building tools at the intersection of medicine and technology.">
-    
+    <link rel="canonical" href="https://mona.md/">
+
+    <!-- Social preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mona Ascha, MD">
+    <meta property="og:description" content="Surgeon, Data Scientist, and Medical Consultant building tools at the intersection of medicine and technology.">
+    <meta property="og:url" content="https://mona.md/">
+    <meta property="og:image" content="https://mona.md/assets/headshot.jpg">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Mona Ascha, MD">
+    <meta name="twitter:description" content="Surgeon, Data Scientist, and Medical Consultant building tools at the intersection of medicine and technology.">
+    <meta name="twitter:image" content="https://mona.md/assets/headshot.jpg">
+
     <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='12' fill='%234A8B8B'/><text x='50' y='68' font-family='Georgia, serif' font-size='56' font-weight='bold' fill='white' text-anchor='middle'>M</text></svg>">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='12' fill='%233D7575'/><text x='50' y='68' font-family='Georgia, serif' font-size='56' font-weight='bold' fill='white' text-anchor='middle'>M</text></svg>">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Mona Ascha",
+      "honorificSuffix": "MD",
+      "url": "https://mona.md/",
+      "image": "https://mona.md/assets/headshot.jpg",
+      "jobTitle": "Surgeon and Data Scientist",
+      "sameAs": [
+        "https://www.linkedin.com/in/mona-ascha/",
+        "https://github.com/mxa256",
+        "https://scholar.google.com/citations?user=pTf1Dt8AAAAJ",
+        "https://monamd.substack.com/"
+      ]
+    }
+    </script>
     
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,8 +55,8 @@
             --color-bg: #FAFAF8;
             --color-text: #1A1A1A;
             --color-text-secondary: #6B6B6B;
-            --color-accent: #4A8B8B;
-            --color-accent-hover: #3D7575;
+            --color-accent: #3D7575;
+            --color-accent-hover: #2F5C5C;
             --color-border: #E8E8E6;
             
             --font-heading: 'Libre Baskerville', Georgia, serif;
@@ -500,7 +533,7 @@ header {
 <header>
     <div class="container">
         <nav class="header-nav">
-            <a href="assets/Mona_Ascha_CV_2025.pdf" target="_blank">CV</a>
+            <a href="assets/Mona_Ascha_CV_2026.pdf" target="_blank">CV</a>
             <a href="https://github.com/mxa256" target="_blank" rel="noopener">GitHub</a>
             <a href="https://scholar.google.com/citations?user=pTf1Dt8AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
             <a href="https://pubmed.ncbi.nlm.nih.gov/?term=mona+ascha" target="_blank" rel="noopener">PubMed</a>
@@ -513,16 +546,14 @@ header {
     <section class="hero">
         <div class="container">
             <!-- Replace src with your photo path -->
-            <img src="assets/headshot.jpg" alt="Mona Ascha" class="hero-photo">
+            <img src="assets/headshot.jpg" alt="Mona Ascha" class="hero-photo" width="888" height="780">
             <h1>Mona Ascha, MD</h1>
             <p class="hero-tagline">
-    <span class="separator">·</span>
     <span class="role-title">Surgeon</span>
     <span class="separator">·</span>
     <span class="role-title">Data Scientist</span>
     <span class="separator">·</span>
     <span class="role-title">Consultant</span>
-    <span class="separator">·</span>
 </p>
         </div>
     </section>
@@ -580,29 +611,28 @@ header {
             <div class="projects-grid">
                 
                 <a href="https://github.com/mxa256/tennis_preds" class="project">
-                    <!-- Replace with actual project image -->
-                    <img src="assets/tennispreds.png" alt="Tennis Predictions" class="project-image">
+                    <img src="assets/tennispreds.webp" alt="Tennis Predictions" class="project-image" loading="lazy" width="660" height="660">
                     <span class="project-category">Predictive Modeling</span>
                     <h3>Tennis Match Predictions</h3>
-                    <p>A betting model that analyzes player statistics, surface performance, and historical matchups to predict professional tennis outcomes.</p>
+                    <p>A match outcomes model that analyzes player statistics, surface performance, and historical matchups to predict professional tennis results.</p>
                 </a>
 
                 <a href="https://nuari.org/" class="project">
-                    <img src="assets/propaganda.png" alt="Propaganda Classifier" class="project-image">
+                    <img src="assets/propaganda.webp" alt="Propaganda Classifier" class="project-image" loading="lazy" width="660" height="660">
                     <span class="project-category">Machine Learning</span>
                     <h3>Propaganda Text Classifier</h3>
                     <p>NLP model trained to identify Russian propaganda in text, distinguishing state-sponsored narratives from organic content.</p>
                 </a>
 
                 <a href="https://pubmed.ncbi.nlm.nih.gov/36156703/" class="project">
-                    <img src="assets/topsurgery.png" alt="Top Surgery Study" class="project-image">
+                    <img src="assets/topsurgery.webp" alt="Top Surgery Study" class="project-image" loading="lazy" width="660" height="660">
                     <span class="project-category">Clinical Research</span>
                     <h3>Outcomes in Top Surgery</h3>
                     <p>Prospective study examining patient-reported outcomes and satisfaction following gender-affirming masculinizing chest surgery.</p>
                 </a>
 
                 <a href="https://pubmed.ncbi.nlm.nih.gov/31633665/" class="project">
-                    <img src="assets/rhinoplasty.png" alt="RhinoNet" class="project-image">
+                    <img src="assets/rhinoplasty.webp" alt="RhinoNet" class="project-image" loading="lazy" width="660" height="660">
                     <span class="project-category">Computer Vision</span>
                     <h3>RhinoNet</h3>
                     <p>Deep learning model for predicting rhinoplasty status, using image recognition to assess natural versus aesthetic results.</p>
@@ -636,7 +666,7 @@ header {
     <section class="links">
         <div class="container">
             <div class="links-row">
-                <a href="assets/Mona_Ascha_CV_2025.pdf" target="_blank">CV</a>
+                <a href="assets/Mona_Ascha_CV_2026.pdf" target="_blank">CV</a>
                 <a href="https://github.com/mxa256" target="_blank" rel="noopener">GitHub</a>
                 <a href="https://scholar.google.com/citations?user=pTf1Dt8AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
                 <a href="https://pubmed.ncbi.nlm.nih.gov/?term=mona+ascha" target="_blank" rel="noopener">PubMed</a>
@@ -672,7 +702,7 @@ header {
                         </svg>
                     </a>
                 </div>
-                <p class="footer-copyright">© 2025 Mona Ascha</p>
+                <p class="footer-copyright">© 2026 Mona Ascha</p>
             </div>
         </div>
     </footer>
